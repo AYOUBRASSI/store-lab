@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this example using the metadata below."
+title: "Store Lab"
+authors:
+  - family-names: Rassi
+    given-names: Ayoub
+version: 1.0.0
+repository-code: "https://github.com/AYOUBRASSI/store-lab"
+abstract: "A teaching example for comparing monthly order and revenue forecasts at two basket sizes."
