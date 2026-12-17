@@ -14,7 +14,7 @@ gcc -Wall -Wextra store.c -o store.exe
 | 10,000 | 2% | USD 45 | 200 | USD 9,000 |
 
 - [x] [Check the baseline](test.md)
-- [ ] Compare with a USD 50 basket
+- [x] Compare with a USD 50 basket
 
 > This example uses whole numbers and excludes costs, returns and taxes.
 
